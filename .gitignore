@@ -1,1 +1,48 @@
+# No Public Echoes
+Echoes Origins
 
+# Node.js
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Lua compilé et paquets générés
+luac.out
+*.src.rock
+
+# Fichiers temporaires et journaux
+*.log
+*.tmp
+*.bak
+*~
+
+# Fichiers personnels ou secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Réglages personnels d'éditeurs
+.vscode/
+.idea/
+
+# Constructions de plugins natifs
+/build/
+/dist/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.pdb
